@@ -4,6 +4,8 @@
 
 <p><img src="./src/assets/coffee.png" alt="极客咖啡贴纸" width="80"> <img src="./src/assets/panda-chibi.png" alt="Q 版小熊猫贴纸" width="80"></p>
 
+![CardCarft 工作台预览](./CardCarft-preview.png)
+
 ## 功能
 
 - **Markdown 实时预览** · 支持行号、撤销重做、表格、任务列表和代码高亮。
